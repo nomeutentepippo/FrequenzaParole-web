@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frequenza Parole — Le parole prendono forma</title>
+  <meta name="description" content="Scopri le parole caratteristiche di canzoni, artisti, film, serie TV, libri, teatro, fumetti e animazione nelle 752 sagome.">
+  <meta name="theme-color" content="#f5f2ea">
+  <meta property="og:title" content="Frequenza Parole — Le parole prendono forma">
+  <meta property="og:description" content="Una raccolta di 752 immagini da leggere, tra musica, cinema e letteratura.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nomeutentepippo.github.io/FrequenzaParole-web/">
+  <meta property="og:image" content="https://nomeutentepippo.github.io/FrequenzaParole-web/immagini/artisti/083-parole.webp">
+  <meta property="og:image:alt" content="Le parole dei Queen nella sagoma di una corona">
+  <link rel="icon" href="segno.svg">
+  <link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="stile.css">
+  <script defer src="catalogo.js"></script>
+  <script defer src="galleria.js"></script>
+</head>
+<body id="inizio">
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="random" viewBox="0 0 24 24"><path d="M3 5h2.5C11 5 13 19 18 19h3m-3.5-3.5L21 19l-3.5 3.5M3 19h2.5c2 0 3.5-2 5-4.5M13.5 9c1.5-2.5 3-4 4.5-4h3m-3.5-3.5L21 5l-3.5 3.5"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  </svg>
+  <a class="skip" href="#raccolta">Vai alla raccolta</a>
+  <header class="wrap">
+    <a class="brand" href="#inizio"><img src="segno.svg" alt="" width="42" height="38">Frequenza Parole</a>
+    <nav aria-label="Navigazione principale">
+      <a href="#raccolta">Raccolta</a>
+      <a href="#metodo">Il metodo</a>
+      <button id="sorpresa" class="pill" aria-label="Sorprendimi" title="Apri una scheda a caso"><svg aria-hidden="true"><use href="#random"/></svg><span>Sorprendimi</span></button>
+    </nav>
+  </header>
+  <main>
+    <section class="intro wrap" aria-labelledby="titolo">
+      <div class="copy">
+        <p class="kicker">Atlante visivo del lessico</p>
+        <h1 id="titolo">Le parole<br><em>prendono forma.</em></h1>
+        <p class="lead">Dai versi di una canzone alle battute di un film, scopri le parole che rendono riconoscibile un’opera.</p>
+        <a class="pill solid" href="#raccolta">Esplora la raccolta <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <figure aria-label="Sette opere in primo piano">
+        <a id="cover" href="#artisti/083"><img fetchpriority="high" src="immagini/artisti/083-parole.webp" alt="Apri la corona di parole dei Queen" width="1280" height="1280"></a>
+        <figcaption>
+          <button id="prev" class="round" aria-label="Esempio precedente"><svg class="back"><use href="#arrow"/></svg></button>
+          <a id="caption" href="#artisti/083" aria-live="polite"><span>Queen</span> <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <button id="next" class="round" aria-label="Esempio successivo"><svg><use href="#arrow"/></svg></button>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="raccolta" aria-labelledby="raccolta-title">
+      <div class="wrap">
+        <div class="section-top">
+          <h2 id="raccolta-title">La raccolta <sup id="numero" aria-live="polite">752</sup></h2>
+          <label class="search"><svg aria-hidden="true"><use href="#lens"/></svg><input id="cerca" type="search" aria-label="Cerca per titolo, autore, artista o parola" placeholder="Cerca titolo, autore o parola" autocomplete="off"></label>
+        </div>
+        <div id="filtri" role="group" aria-label="Filtra per categoria"></div>
+        <div id="griglia"></div>
+        <div id="vuoto" hidden>
+          <h3>Nessuna corrispondenza</h3>
+          <p>La ricerca include titoli, autori, artisti e le prime otto parole di ogni classifica.</p>
+          <button class="pill" id="reset">Mostra tutta la raccolta</button>
+        </div>
+        <div id="pagine" role="navigation" aria-label="Pagine della raccolta"></div>
+        <noscript>Attiva JavaScript per esplorare le 752 schede.</noscript>
+      </div>
+    </section>
+    <section class="wrap metodo" id="metodo" aria-labelledby="metodo-title">
+      <div>
+        <p class="kicker">Il metodo</p>
+        <h2 id="metodo-title">Come si legge<br> una <em>sagoma?</em></h2>
+        <p>Ogni opera ha due immagini. La prima raccoglie le parole più caratteristiche, la seconda disegna la stessa figura con il titolo o il nome dell’artista.</p>
+        <p>La ricerca considera titoli, autori, interpreti e le otto parole in cima a ciascuna classifica.</p>
+      </div>
+      <div class="notes">
+        <details open>
+          <summary>Perché alcune parole sono più grandi?<svg><use href="#plus"/></svg></summary>
+          <p>Il punteggio tiene conto di quanto una parola ricorre nell’opera e di quanto è rara nei testi di confronto. In <a href="#film/028">Jurassic Park</a>, per esempio, «debugging» compare 4 volte e precede «dinosauro», che ne conta 35.</p>
+          <p>La dimensione suggerisce il peso della parola e dipende anche dallo spazio nella figura. Per conoscere i conteggi esatti, apri la scheda. L’ordine segue il punteggio.</p>
+        </details>
+        <details>
+          <summary>Musica, cinema e serie TV<svg><use href="#plus"/></svg></summary>
+          <p>Per le canzoni si confronta il singolo testo con altri brani nella stessa lingua. Per gli artisti conta anche in quante composizioni diverse ricorre la parola. Il riferimento musicale comprende 6.400 brani in inglese e 3.360 in italiano.</p>
+          <p>Per i film si contano le forme delle parole nei sottotitoli. Per le serie si raggruppano le forme dello stesso lemma negli episodi disponibili in italiano e si escludono le parole del titolo. La copertura può variare da una serie all’altra.</p>
+        </details>
+        <details>
+          <summary>Libri e teatro<svg><use href="#plus"/></svg></summary>
+          <p>Romanzi e copioni si confrontano con una raccolta di romanzi. Le diverse forme di una parola vengono ricondotte al lemma. Per il teatro si isolano le battute, togliendo per quanto possibile le didascalie e i nomi di chi parla. Edizioni e traduzioni diverse possono cambiare il risultato.</p>
+        </details>
+        <details>
+          <summary>Fumetti, manga e animazione<svg><use href="#plus"/></svg></summary>
+          <p>I 60 titoli si basano su campioni parziali di citazioni, anche da adattamenti e traduzioni di lavoro. La classifica integra i conteggi osservati con 10.000 occorrenze simulate per titolo, usando il vocabolario del campione.</p>
+          <p>La scheda distingue le due quantità. Solo la colonna «Osservate» conta le parole effettivamente rilevate nel campione. I risultati possono variare rispetto all’opera completa.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Frequenza Parole</span><a href="https://github.com/nomeutentepippo/FrequenzaParole-web">GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a><a href="#inizio">Torna su <svg aria-hidden="true" class="up"><use href="#arrow"/></svg></a></footer>
+  <dialog id="scheda" aria-labelledby="nome">
+    <div class="bar">
+      <div class="switch" role="group" aria-label="Versione della figura">
+        <button id="parole" aria-pressed="true">Parole</button>
+        <button id="mostra-titolo" aria-pressed="false">Titolo</button>
+      </div>
+      <button class="round" id="prima" aria-label="Scheda precedente"><svg class="back"><use href="#arrow"/></svg></button>
+      <button class="round" id="dopo" aria-label="Scheda successiva"><svg><use href="#arrow"/></svg></button>
+      <button class="round" id="chiudi" aria-label="Chiudi scheda" autofocus><svg><use href="#x"/></svg></button>
+    </div>
+    <div class="inside">
+      <button id="ingrandisci" aria-label="Ingrandisci immagine"><img id="tavola" alt=""><span class="round"><svg><use href="#expand"/></svg></span></button>
+      <div class="info">
+        <p class="kicker" id="tipo"></p>
+        <h2 id="nome"></h2>
+        <p id="autore"></p>
+        <table aria-label="Prime otto parole per punteggio"><thead></thead><tbody></tbody></table>
+        <p id="nota"></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="zoom" aria-label="Immagine ingrandita">
+    <button class="round" aria-label="Chiudi ingrandimento" autofocus><svg><use href="#x"/></svg></button>
+    <div><img alt=""></div>
+  </dialog>
+</body>
+</html>
