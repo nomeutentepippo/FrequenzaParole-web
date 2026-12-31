@@ -2,7 +2,7 @@
 
 [**Esplora la raccolta su GitHub Pages**](https://nomeutentepippo.github.io/FrequenzaParole-web/)
 
-Quali parole raccontano meglio un’opera? Il progetto ha raccolto le parole caratteristiche di 752 opere e repertori in altrettante sagome. Apri una scheda e passa da **Parole** a **Titolo** per scoprire la seconda versione della figura.
+Quali parole raccontano meglio un’opera? Le parole caratteristiche di 752 opere e repertori formano altrettante sagome. Apri una scheda e passa da **Parole** a **Titolo** per scoprire la seconda versione della figura.
 
 [![Le parole dei Queen nella sagoma di una corona](immagini/artisti/083-parole.webp)](https://nomeutentepippo.github.io/FrequenzaParole-web/#artisti/083)
 
